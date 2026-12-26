@@ -132,7 +132,7 @@
 
 .mir-gradient {
     background: linear-gradient(135deg, var(--mir-cyan), var(--mir-violet));
-    -webkit-background-clip: text;
+    -webkit-background-clip: text;    
     -webkit-text-fill-color: transparent;
 }
 
