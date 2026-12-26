@@ -391,13 +391,6 @@
     text-decoration: none;
 }
 
-.team-avatar {
-    width: 115px;
-    height: 115px;
-    margin: 0 auto 18px;
-    font-size: 2rem;
-}
-
 .team-card h3 {
     margin: 0 0 5px;
 }
@@ -418,6 +411,37 @@
     font-weight: 600;
 }
 
+
+/* =========================================
+   IMÁGENES DEL EQUIPO
+========================================= */
+
+.team-avatar {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid rgba(0, 240, 255, 0.4);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.15);
+    transition: var(--mir-transition);
+}
+
+.team-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.team-card:hover .team-avatar {
+    border-color: var(--mir-cyan);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.4);
+    transform: scale(1.05);
+}
+
+
+
 /* =========================================
    PERFIL INDIVIDUAL
 ========================================= */
@@ -435,10 +459,20 @@
 }
 
 .profile-avatar {
-    width: 160px;
-    height: 160px;
+    width: 180px;
+    height: 180px;
     margin: auto auto 20px;
-    font-size: 3rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--mir-cyan);
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.2);
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .profile-aside h2 {
