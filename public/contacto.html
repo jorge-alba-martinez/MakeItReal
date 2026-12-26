@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | MakeItReal</title>
+
+    <link rel="stylesheet" href="../CSS/global.css">
+    <link rel="stylesheet" href="../CSS/paginas.css">
+</head>
+
+<body class="page-contacto">
+
+    <!-- NAVEGACIÓN -->
+    <header class="mir-header">
+        <div class="mir-container mir-nav">
+
+            <a href="producto.html" class="mir-logo">
+                MIR<span>AI</span>
+            </a>
+
+            <button class="mir-menu">☰</button>
+
+            <nav class="mir-links">
+                <a href="producto.html">Producto</a>
+                <a href="equipo.html">Equipo</a>
+                <a href="socios.html">Socios</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="mir-hero mir-container">
+
+            <span class="mir-eyebrow">
+                ESTAMOS AL OTRO LADO
+            </span>
+
+            <h1>
+                Hablemos de
+                <span class="mir-gradient">nuevas realidades</span>
+            </h1>
+
+            <p>
+                ¿Tienes alguna pregunta, propuesta o quieres conocer
+                más sobre nuestras soluciones de realidad virtual
+                y realidad aumentada? Estamos aquí para ayudarte.
+            </p>
+
+        </section>
+
+
+        <section class="mir-section">
+
+            <div class="mir-container contact-layout">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="mir-card contact-info">
+
+                    <span class="mir-eyebrow">
+                        CONTACTO DIRECTO
+                    </span>
+
+                    <h2>Conecta con nosotros</h2>
+
+                    <p>
+                        Nos encantará conocer tus ideas y ayudarte
+                        a descubrir todas las posibilidades de MIRAI.
+                    </p>
+
+                    <div class="contact-item">
+                        <strong>Correo electrónico</strong>
+                        <a href="mailto:9406284@alumnos.ufv.es">
+                            9406284@alumnos.ufv.es
+                        </a>
+                    </div>
+
+
+
+                    <div class="contact-item">
+                        <strong>Horario de atención</strong>
+                        <p>Lunes a viernes: 09:00 - 18:00</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Redes sociales</strong>
+                        <p>@MakeItReal</p>
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULARIO -->
+                <div class="mir-card contact-form">
+
+                    <h2>Envíanos un mensaje</h2>
+
+                    <p>
+                        Rellena el siguiente formulario y nos pondremos
+                        en contacto contigo.
+                    </p>
+
+                    <form id="contact-form">
+
+                        <div class="contact-grid">
+
+                            <div class="contact-field">
+                                <label for="nombre">Nombre *</label>
+
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Tu nombre"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="contact-field">
+                                <label for="email">Correo electrónico *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="nombre@ejemplo.com"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="contact-field full">
+
+                                <label for="asunto">
+                                    Motivo de contacto *
+                                </label>
+
+                                <select id="asunto" name="asunto" required>
+
+                                    <option value="">
+                                        Selecciona una opción
+                                    </option>
+
+                                    <option>Información del producto</option>
+                                    <option>Colaboraciones</option>
+                                    <option>Soporte técnico</option>
+                                    <option>Prensa y medios</option>
+                                    <option>Otros</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="contact-field full">
+
+                                <label for="mensaje">Mensaje *</label>
+
+                                <textarea
+                                    id="mensaje"
+                                    name="mensaje"
+                                    placeholder="Cuéntanos en qué podemos ayudarte..."
+                                    minlength="10"
+                                    required
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <button type="submit" class="mir-button">
+                            Enviar mensaje →
+                        </button>
+
+                        <p class="contact-note">
+                            * Campos obligatorios.
+                        </p>
+
+                        <div
+                            id="contact-success"
+                            class="contact-success"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="mir-footer">
+        <div class="mir-container mir-footer-content">
+            <span>© 2026 MIRAI. Todos los derechos reservados.</span>
+            <a href="producto.html">Volver al inicio</a>
+        </div>
+    </footer>
+
+
+    <script src="../js/nav-pages.js" defer></script>
+    <script src="../js/contacto-form.js" defer></script>
+
+</body>
+</html>
