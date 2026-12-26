@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakeItReal | Vision One — Realidad Virtual y Aumentada</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN (solo para utilidades de layout y responsive) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Estilos globales del proyecto -->
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+<body class="page-producto antialiased relative">
+
+    <!-- Canvas de partículas de fondo -->
+    <canvas id="particles-canvas" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
+
+    <!-- Navegación -->
+    <header class="fixed top-0 w-full z-40 px-4 py-4">
+        <nav class="max-w-7xl mx-auto mir-glass px-6 py-3 flex items-center justify-between">
+            <a href="#" class="font-display text-xl font-bold tracking-tight flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-[var(--mir-cyan)] shadow-[0_0_12px_var(--mir-cyan)]"></span>
+                MakeItReal
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm text-[var(--mir-text-muted)]">
+                <a href="#modos" class="hover:text-white transition-colors">VR / AR</a>
+                <a href="#tecnologia" class="hover:text-white transition-colors">Tecnología</a>
+                <a href="#casos" class="hover:text-white transition-colors">Casos de Uso</a>
+                <a href="#precios" class="hover:text-white transition-colors">Precios</a>
+            </div>
+            <button onclick="openModal('Vision One Pro')" class="mir-btn-primary text-sm !py-2 !px-5">
+                Pre-reservar
+            </button>
+        </nav>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- HERO SECTION -->
+        <section class="min-h-screen pt-32 pb-20 px-6 flex items-center">
+            <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center w-full">
+                <div class="space-y-6">
+                    <span class="inline-block px-4 py-1.5 rounded-full text-xs font-medium tracking-wider uppercase mir-glass text-[var(--mir-cyan)]">
+                        Nuevo Lanzamiento 2026
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                        Rompe el límite entre lo <span class="mir-text-gradient">Real y Virtual</span>
+                    </h1>
+                    <p class="text-lg text-[var(--mir-text-muted)] max-w-xl">
+                        Presentamos <strong class="text-white">Vision One</strong>. Un visor ultraligero que fusiona Realidad Virtual inmersiva en 8K con Realidad Aumentada de latencia cero.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <button onclick="openModal('Vision One Standard')" class="mir-btn-primary">
+                            Reservar ahora — $899
+                        </button>
+                        <a href="#modos" class="mir-glass px-7 py-3 !rounded-full text-sm font-medium hover:text-white inline-flex items-center">
+                            Explorar tecnología
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ilustración SVG interactiva del visor con paralaje y flotación -->
+                <div class="flex justify-center" id="hero-visual-wrapper">
+                    <div id="hero-visor" class="hero-parallax animate-float w-full max-w-md mir-glass p-8 relative">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-[var(--mir-cyan)] to-[var(--mir-violet)] rounded-[var(--mir-radius-md)] blur opacity-20 -z-10"></div>
+                        <svg viewBox="0 0 400 220" class="w-full h-auto drop-shadow-[0_0_25px_rgba(0,240,255,0.25)]">
+                            <defs>
+                                <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#0F172A"/>
+                                    <stop offset="100%" stop-color="#1E293B"/>
+                                </linearGradient>
+                                <linearGradient id="lensGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.8"/>
+                                    <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Correa -->
+                            <path d="M40 90 C10 90, 10 130, 40 130 L360 130 C390 130, 390 90, 360 90 Z" fill="#0F172A" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+                            <!-- Cuerpo del visor -->
+                            <rect x="65" y="45" width="270" height="130" rx="45" fill="url(#visorGrad)" stroke="url(#lensGlow)" stroke-width="3"/>
+                            <!-- Cristal frontal -->
+                            <rect x="85" y="65" width="230" height="90" rx="32" fill="#07090E" opacity="0.9"/>
+                            <!-- Reflejo futurista -->
+                            <path d="M110 85 Q200 65 290 85" stroke="#00F0FF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+                            <circle cx="145" cy="115" r="22" fill="none" stroke="rgba(0,240,255,0.3)" stroke-width="2"/>
+                            <circle cx="255" cy="115" r="22" fill="none" stroke="rgba(139,92,246,0.3)" stroke-width="2"/>
+                            <!-- Sensores laterales -->
+                            <circle cx="100" cy="110" r="4" fill="#00F0FF"/>
+                            <circle cx="300" cy="110" r="4" fill="#8B5CF6"/>
+                        </svg>
+                        <div class="mt-6 flex justify-between text-xs text-[var(--mir-text-muted)] border-t border-[var(--mir-border)] pt-4">
+                            <span>Micro-OLED 8K</span>
+                            <span>120 Hz</span>
+                            <span>210 g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTOR INTERACTIVO VR / AR -->
+        <section id="modos" class="py-24 px-6 max-w-7xl mx-auto">
+            <div class="text-center mb-12 space-y-3">
+                <h2 class="text-3xl md:text-5xl font-bold">Dos mundos. <span class="mir-text-gradient">Un solo visor.</span></h2>
+                <p class="text-[var(--mir-text-muted)] max-w-2xl mx-auto">Cambia instantáneamente entre inmersión total y realidad aumentada con un toque lateral.</p>
+            </div>
+
+            <div class="flex justify-center gap-4 mb-10">
+                <button id="btn-vr" onclick="setMode('vr')" class="mir-glass px-8 py-3 font-medium mode-active">
+                    Modo VR (Inmersión)
+                </button>
+                <button id="btn-ar" onclick="setMode('ar')" class="mir-glass px-8 py-3 font-medium">
+                    Modo AR (Passthrough)
+                </button>
+            </div>
+
+            <div id="mode-display" class="mir-glass p-8 md:p-12 grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <span id="mode-badge" class="text-xs font-semibold uppercase tracking-widest text-[var(--mir-cyan)]">Inmersión Total</span>
+                    <h3 id="mode-title" class="text-3xl font-bold">Realidad Virtual sin fronteras</h3>
+                    <p id="mode-desc" class="text-[var(--mir-text-muted)]">
+                        Bloquea el entorno exterior y sumérgete en entornos fotorrealistas con seguimiento ocular de precisión milimétrica y audio espacial 3D.
+                    </p>
+                    <ul id="mode-specs" class="space-y-2 text-sm pt-2">
+                        <li>✦ Campo de visión de 120°</li>
+                        <li>✦ Renderizado foveado con IA</li>
+                        <li>✦ Controladores hápticos de baja latencia</li>
+                    </ul>
+                </div>
+                <div id="mode-visual" class="h-64 rounded-[var(--mir-radius-md)] border border-[var(--mir-border)] flex items-center justify-center bg-gradient-to-br from-[#00F0FF]/10 to-[#8B5CF6]/10">
+                    <div class="text-center p-6">
+                        <div class="text-5xl mb-3">🌌</div>
+                        <p class="font-display text-lg">Entorno 360° Activo</p>
+                        <p class="text-xs text-[var(--mir-text-muted)]">Latencia: 4 ms</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENTO GRID DE TECNOLOGÍA -->
+        <section id="tecnologia" class="py-24 px-6 max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Ingeniería de <span class="mir-text-gradient">próxima generación</span></h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="mir-glass p-8 md:col-span-2 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Chip Neural MakeItReal X1</h3>
+                        <p class="text-[var(--mir-text-muted)]">Procesa 12 cámaras de seguimiento simultáneas y renderiza hologramas estables sin mareos ni retrasos perceptibles.</p>
+                    </div>
+                    <div class="mt-8 text-4xl font-display font-bold mir-text-gradient">4.2 ms</div>
+                </div>
+                <div class="mir-glass p-8">
+                    <h3 class="text-xl font-bold mb-2">Ultraligero</h3>
+                    <p class="text-[var(--mir-text-muted)] text-sm">Chasis de aleación de magnesio y fibra de carbono diseñado para sesiones de 4+ horas.</p>
+                    <div class="mt-8 text-4xl font-display font-bold text-[var(--mir-cyan)]">210 g</div>
+                </div>
+                <div class="mir-glass p-8">
+                    <h3 class="text-xl font-bold mb-2">Batería Modular</h3>
+                    <p class="text-[var(--mir-text-muted)] text-sm">Intercambio en caliente sin apagar el sistema.</p>
+                    <div class="mt-6 text-3xl font-display font-bold text-[var(--mir-violet)]">Hasta 5h</div>
+                </div>
+                <div class="mir-glass p-8 md:col-span-2">
+                    <h3 class="text-xl font-bold mb-2">Audio Espacial Adaptativo</h3>
+                    <p class="text-[var(--mir-text-muted)] text-sm">Altavoces direccionales integrados en las patillas que ajustan la acústica a la forma de tu habitación en tiempo real.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CASOS DE USO -->
+        <section id="casos" class="py-24 px-6 max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center">Diseñado para <span class="mir-text-gradient">cada industria</span></h2>
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="setUseCase('gaming')" class="usecase-btn mir-glass px-5 py-2 text-sm mode-active" data-case="gaming">Gaming</button>
+                <button onclick="setUseCase('diseno')" class="usecase-btn mir-glass px-5 py-2 text-sm" data-case="diseno">Diseño 3D</button>
+                <button onclick="setUseCase('medicina')" class="usecase-btn mir-glass px-5 py-2 text-sm" data-case="medicina">Medicina</button>
+            </div>
+            <div class="mir-glass p-8 md:p-10 text-center max-w-3xl mx-auto">
+                <h3 id="usecase-title" class="text-2xl font-bold mb-3">Gaming de inmersión absoluta</h3>
+                <p id="usecase-desc" class="text-[var(--mir-text-muted)]">
+                    Disfruta de títulos en 8K nativos con tasa de refresco de 120 Hz y seguimiento de manos para interactuar de forma natural sin mandos si lo prefieres.
+                </p>
+            </div>
+        </section>
+
+        <!-- PRECIOS -->
+        <section id="precios" class="py-24 px-6 max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Elige tu edición <span class="mir-text-gradient">Vision One</span></h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Standard -->
+                <div class="mir-glass p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold">Standard</h3>
+                        <p class="text-[var(--mir-text-muted)] text-sm mt-1">Para uso diario, gaming y entretenimiento.</p>
+                        <div class="text-4xl font-display font-bold my-6">$899</div>
+                        <ul class="space-y-3 text-sm text-[var(--mir-text-muted)] mb-8">
+                            <li>✓ Almacenamiento de 256 GB</li>
+                            <li>✓ Batería estándar (3.5 horas)</li>
+                            <li>✓ Controladores hápticos incluidos</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Vision One Standard ($899)')" class="mir-glass w-full py-3 font-medium hover:text-white">
+                        Reservar Standard
+                    </button>
+                </div>
+
+                <!-- Pro -->
+                <div class="mir-glass p-8 border-[var(--mir-cyan)] relative flex flex-col justify-between">
+                    <span class="absolute -top-3 right-6 bg-[var(--mir-cyan)] text-[#07090E] text-xs font-bold px-3 py-1 rounded-full">
+                        Recomendado
+                    </span>
+                    <div>
+                        <h3 class="text-2xl font-bold">Pro Edition</h3>
+                        <p class="text-[var(--mir-text-muted)] text-sm mt-1">Para creadores, desarrolladores y empresas.</p>
+                        <div class="text-4xl font-display font-bold my-6 mir-text-gradient">$1,299</div>
+                        <ul class="space-y-3 text-sm text-[var(--mir-text-muted)] mb-8">
+                            <li>✓ Almacenamiento de 1 TB</li>
+                            <li>✓ Doble batería modular (5+ horas)</li>
+                            <li>✓ SDK MakeItReal Studio incluido</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Vision One Pro ($1,299)')" class="mir-btn-primary w-full">
+                        Reservar Pro
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-[var(--mir-border)] py-10 px-6 text-center text-sm text-[var(--mir-text-muted)]">
+        <p>© 2026 MakeItReal. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- MODAL DE PRE-RESERVA -->
+    <div id="preorder-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+        <div class="mir-glass max-w-md w-full p-8 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-[var(--mir-text-muted)] hover:text-white text-xl">&times;</button>
+            <div id="modal-form-content">
+                <h3 class="text-2xl font-bold mb-2">Pre-reserva tu visor</h3>
+                <p id="modal-edition-label" class="text-sm text-[var(--mir-cyan)] mb-6">Vision One Pro</p>
+                <form onsubmit="submitReservation(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs text-[var(--mir-text-muted)] mb-1">Nombre completo</label>
+                        <input type="text" required placeholder="Alex García" class="w-full px-4 py-2.5 rounded-lg bg-[#07090E] border border-[var(--mir-border)] text-white focus:outline-none focus:border-[var(--mir-cyan)]">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-[var(--mir-text-muted)] mb-1">Correo electrónico</label>
+                        <input type="email" required placeholder="alex@ejemplo.com" class="w-full px-4 py-2.5 rounded-lg bg-[#07090E] border border-[var(--mir-border)] text-white focus:outline-none focus:border-[var(--mir-cyan)]">
+                    </div>
+                    <button type="submit" class="mir-btn-primary w-full mt-2">Confirmar reserva</button>
+                </form>
+            </div>
+            <div id="modal-success-content" class="hidden text-center py-6 space-y-4">
+                <div class="text-5xl">✨</div>
+                <h3 class="text-2xl font-bold">¡Reserva confirmada!</h3>
+                <p class="text-sm text-[var(--mir-text-muted)]">Te hemos enviado un correo con tu número de prioridad en la cola de envío.</p>
+                <button onclick="closeModal()" class="mir-btn-primary px-8">Listo</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. Selector VR / AR
+        function setMode(mode) {
+            const btnVr = document.getElementById('btn-vr');
+            const btnAr = document.getElementById('btn-ar');
+            const badge = document.getElementById('mode-badge');
+            const title = document.getElementById('mode-title');
+            const desc = document.getElementById('mode-desc');
+            const specs = document.getElementById('mode-specs');
+            const visual = document.getElementById('mode-visual');
+
+            if (mode === 'vr') {
+                btnVr.classList.add('mode-active');
+                btnAr.classList.remove('mode-active');
+                badge.textContent = 'Inmersión Total';
+                title.textContent = 'Realidad Virtual sin fronteras';
+                desc.textContent = 'Bloquea el entorno exterior y sumérgete en entornos fotorrealistas con seguimiento ocular de precisión milimétrica y audio espacial 3D.';
+                specs.innerHTML = '<li>✦ Campo de visión de 120°</li><li>✦ Renderizado foveado con IA</li><li>✦ Controladores hápticos de baja latencia</li>';
+                visual.innerHTML = '<div class="text-center p-6"><div class="text-5xl mb-3">🌌</div><p class="font-display text-lg">Entorno 360° Activo</p><p class="text-xs text-[var(--mir-text-muted)]">Latencia: 4 ms</p></div>';
+            } else {
+                btnAr.classList.add('mode-active');
+                btnVr.classList.remove('mode-active');
+                badge.textContent = 'Passthrough 4K';
+                title.textContent = 'Realidad Aumentada en tu espacio';
+                desc.textContent = 'Visualiza tu entorno real con nitidez fotográfica mientras superpones pantallas flotantes, modelos 3D e interfaces táctiles en el aire.';
+                specs.innerHTML = '<li>✦ Cámaras duales RGB a color 120 fps</li><li>✦ Mapeo espacial instantáneo</li><li>✦ Interacción directa con gestos de mano</li>';
+                visual.innerHTML = '<div class="text-center p-6"><div class="text-5xl mb-3">🧊</div><p class="font-display text-lg">Hologramas Anclados</p><p class="text-xs text-[var(--mir-text-muted)]">Precisión: 0.5 mm</p></div>';
+            }
+        }
+
+        // 2. Casos de Uso
+        const useCases = {
+            gaming: {
+                title: 'Gaming de inmersión absoluta',
+                desc: 'Disfruta de títulos en 8K nativos con tasa de refresco de 120 Hz y seguimiento de manos para interactuar de forma natural sin mandos si lo prefieres.'
+            },
+            diseno: {
+                title: 'Diseño 3D y Arquitectura',
+                desc: 'Esculpe prototipos en el aire a escala 1:1 y colabora en tiempo real con equipos remotos alrededor de un mismo holograma.'
+            },
+            medicina: {
+                title: 'Simulación y Precisión Médica',
+                desc: 'Visualiza resonancias en 3D superpuestas y entrena procedimientos complejos en un entorno seguro sin riesgo para el paciente.'
+            }
+        };
+
+        function setUseCase(key) {
+            document.querySelectorAll('.usecase-btn').forEach(btn => {
+                btn.classList.toggle('mode-active', btn.dataset.case === key);
+            });
+            document.getElementById('usecase-title').textContent = useCases[key].title;
+            document.getElementById('usecase-desc').textContent = useCases[key].desc;
+        }
+
+        // 3. Efecto Parallax 3D en el visor del Hero
+        const visor = document.getElementById('hero-visor');
+        document.addEventListener('mousemove', (e) => {
+            if (!visor) return;
+            const x = (window.innerWidth / 2 - e.pageX) / 40;
+            const y = (window.innerHeight / 2 - e.pageY) / 40;
+            visor.style.transform = `rotateY(${-x}deg) rotateX(${y}deg)`;
+        });
+
+        // 4. Modal de Pre-reserva
+        const modal = document.getElementById('preorder-modal');
+        function openModal(edition) {
+            document.getElementById('modal-edition-label').textContent = edition;
+            document.getElementById('modal-form-content').classList.remove('hidden');
+            document.getElementById('modal-success-content').classList.add('hidden');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitReservation(e) {
+            e.preventDefault();
+            document.getElementById('modal-form-content').classList.add('hidden');
+            document.getElementById('modal-success-content').classList.remove('hidden');
+        }
+
+        // 5. Partículas de fondo sutiles
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        for (let i = 0; i < 45; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: Math.random() * 1.8 + 0.5,
+                vx: (Math.random() - 0.5) * 0.3,
+                vy: (Math.random() - 0.5) * 0.3
+            });
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#00F0FF';
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fill();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+    </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+:root {
+    --mir-bg-dark: #07090E;
+    --mir-bg-surface: rgba(15, 23, 42, 0.65);
+    --mir-bg-surface-hover: rgba(30, 41, 59, 0.8);
+
+    /* Acentos Neón */
+    --mir-cyan: #00F0FF;
+    --mir-violet: #8B5CF6;
+    --mir-blue: #3B82F6;
+
+    /* Textos */
+    --mir-text-main: #F8FAFC;
+    --mir-text-muted: #94A3B8;
+
+    /* Bordes y efectos */
+    --mir-border: rgba(255, 255, 255, 0.08);
+    --mir-border-glow: rgba(0, 240, 255, 0.35);
+
+    /* Tipografías */
+    --mir-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --mir-font-display: 'Space Grotesk', system-ui, sans-serif;
+
+    /* Radios y transiciones */
+    --mir-radius-sm: 8px;
+    --mir-radius-md: 16px;
+    --mir-radius-lg: 24px;
+    --mir-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 2. COMPONENTES REUTILIZABLES (Para todo el equipo) */
+.mir-glass {
+    background: var(--mir-bg-surface);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--mir-border);
+    border-radius: var(--mir-radius-md);
+    transition: var(--mir-transition);
+}
+
+.mir-glass:hover {
+    background: var(--mir-bg-surface-hover);
+    border-color: var(--mir-border-glow);
+}
+
+.mir-text-gradient {
+    background: linear-gradient(135deg, var(--mir-cyan), var(--mir-violet));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.mir-btn-primary {
+    background: linear-gradient(135deg, var(--mir-cyan), var(--mir-blue));
+    color: var(--mir-bg-dark);
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.75rem 1.75rem;
+    border: none;
+    cursor: pointer;
+    transition: var(--mir-transition);
+}
+
+.mir-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.4);
+}
+
+/* ==========================================================================
+   3. ESTILOS EXCLUSIVOS: PÁGINA DE PRODUCTO (public/producto.html)
+   Todo está encapsulado bajo .page-producto para no afectar a otras vistas
+   ========================================================================== */
+.page-producto {
+    background-color: var(--mir-bg-dark);
+    color: var(--mir-text-main);
+    font-family: var(--mir-font-sans);
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.page-producto h1,
+.page-producto h2,
+.page-producto h3,
+.page-producto .font-display {
+    font-family: var(--mir-font-display);
+}
+
+/* Scrollbar solo para la página de producto */
+.page-producto::-webkit-scrollbar {
+    width: 8px;
+}
+
+.page-producto::-webkit-scrollbar-track {
+    background: var(--mir-bg-dark);
+}
+
+.page-producto::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.4);
+    border-radius: 4px;
+}
+
+.page-producto::-webkit-scrollbar-thumb:hover {
+    background: var(--mir-cyan);
+}
+
+/* Clases interactivas específicas de producto.html */
+.page-producto .hero-parallax {
+    transform-style: preserve-3d;
+    transition: transform 0.15s ease-out;
+}
+
+.page-producto .mode-active {
+    background: linear-gradient(135deg, rgba(0, 240, 255, 0.15), rgba(139, 92, 246, 0.15));
+    border-color: var(--mir-cyan);
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.2);
+}
+
+.page-producto .modal-backdrop {
+    background: rgba(7, 9, 14, 0.8);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Animación flotante */
+@keyframes mir-float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+}
+
+.page-producto .animate-float {
+    animation: mir-float 5s ease-in-out infinite;
+}
