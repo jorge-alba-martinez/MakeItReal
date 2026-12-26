@@ -1,0 +1,516 @@
+
+/* =========================================
+   ESTILOS GENERALES DE LAS NUEVAS PÁGINAS
+========================================= */
+
+.page-contacto,
+.page-socios,
+.page-equipo,
+.page-integrante {
+    background:
+        radial-gradient(circle at 15% 10%, rgba(0,240,255,.10), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(139,92,246,.13), transparent 35%),
+        var(--mir-bg-dark);
+    color: var(--mir-text-main);
+    font-family: var(--mir-font-sans);
+    min-height: 100vh;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.page-contacto *,
+.page-socios *,
+.page-equipo *,
+.page-integrante * {
+    box-sizing: border-box;
+}
+
+.page-contacto h1,
+.page-contacto h2,
+.page-socios h1,
+.page-socios h2,
+.page-equipo h1,
+.page-equipo h2,
+.page-integrante h1,
+.page-integrante h2,
+.page-integrante h3 {
+    font-family: var(--mir-font-display);
+}
+
+.mir-container {
+    width: min(1120px, calc(100% - 40px));
+    margin: auto;
+}
+
+/* =========================================
+   NAVEGACIÓN
+========================================= */
+
+.mir-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(7,9,14,.9);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--mir-border);
+}
+
+.mir-nav {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.mir-logo {
+    color: white;
+    text-decoration: none;
+    font: 700 1.5rem var(--mir-font-display);
+}
+
+.mir-logo span {
+    color: var(--mir-cyan);
+}
+
+.mir-links {
+    display: flex;
+    gap: 28px;
+}
+
+.mir-links a {
+    text-decoration: none;
+    color: var(--mir-text-muted);
+    transition: var(--mir-transition);
+}
+
+.mir-links a:hover,
+.mir-links a.active {
+    color: var(--mir-cyan);
+}
+
+.mir-menu {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--mir-border);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* =========================================
+   ELEMENTOS GENERALES
+========================================= */
+
+.mir-hero {
+    padding: 85px 0 55px;
+    text-align: center;
+}
+
+.mir-eyebrow {
+    color: var(--mir-cyan);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+.mir-hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    margin: 15px 0;
+    letter-spacing: -.05em;
+}
+
+.mir-hero p {
+    color: var(--mir-text-muted);
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.05rem;
+}
+
+.mir-gradient {
+    background: linear-gradient(135deg, var(--mir-cyan), var(--mir-violet));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mir-section {
+    padding: 30px 0 85px;
+}
+
+.mir-section-title {
+    margin-bottom: 30px;
+}
+
+.mir-section-title h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.mir-section-title p {
+    color: var(--mir-text-muted);
+}
+
+.mir-card {
+    background: var(--mir-bg-surface);
+    border: 1px solid var(--mir-border);
+    border-radius: var(--mir-radius-lg);
+    backdrop-filter: blur(12px);
+    transition: var(--mir-transition);
+}
+
+.mir-card:hover {
+    border-color: var(--mir-border-glow);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+.mir-button {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--mir-cyan), var(--mir-blue));
+    color: var(--mir-bg-dark);
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: var(--mir-transition);
+}
+
+.mir-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0,240,255,.35);
+}
+
+.mir-footer {
+    border-top: 1px solid var(--mir-border);
+    padding: 28px 0;
+    color: var(--mir-text-muted);
+    font-size: .9rem;
+}
+
+.mir-footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* =========================================
+   CONTACTO
+========================================= */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.contact-info,
+.contact-form {
+    padding: 30px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    margin-top: 0;
+}
+
+.contact-info p,
+.contact-form > p {
+    color: var(--mir-text-muted);
+}
+
+.contact-item {
+    padding: 17px 0;
+    border-top: 1px solid var(--mir-border);
+}
+
+.contact-item strong {
+    display: block;
+    color: var(--mir-cyan);
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+.contact-field.full {
+    grid-column: 1 / -1;
+}
+
+.contact-field label {
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    padding: 13px;
+    background: rgba(7,9,14,.7);
+    color: white;
+    border: 1px solid var(--mir-border);
+    border-radius: var(--mir-radius-sm);
+    font: inherit;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    outline: none;
+    border-color: var(--mir-cyan);
+}
+
+.contact-field textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-field option {
+    background: #0f172a;
+}
+
+.contact-note {
+    font-size: .8rem;
+    color: var(--mir-text-muted);
+}
+
+.contact-success {
+    display: none;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid var(--mir-cyan);
+    border-radius: 10px;
+    background: rgba(0,240,255,.08);
+}
+
+/* =========================================
+   SOCIOS E INFLUENCERS
+========================================= */
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.partner-card {
+    padding: 25px;
+}
+
+.partner-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.partner-avatar,
+.team-avatar,
+.profile-avatar {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #071018;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--mir-cyan), var(--mir-violet));
+    box-shadow: 0 0 25px rgba(0,240,255,.15);
+    flex-shrink: 0;
+}
+
+.partner-avatar {
+    width: 65px;
+    height: 65px;
+    font-size: 1.2rem;
+}
+
+.partner-card h3 {
+    margin: 0;
+}
+
+.partner-username {
+    color: var(--mir-cyan);
+    font-size: .85rem;
+}
+
+.partner-card p {
+    color: var(--mir-text-muted);
+}
+
+.partner-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    margin: 4px 3px 0 0;
+    border: 1px solid var(--mir-border);
+    border-radius: 999px;
+    color: var(--mir-text-muted);
+    font-size: .75rem;
+}
+
+.partner-cta {
+    margin-top: 40px;
+    padding: 35px;
+    text-align: center;
+}
+
+/* =========================================
+   EQUIPO
+========================================= */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.team-card {
+    display: block;
+    padding: 25px 18px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+.team-avatar {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 18px;
+    font-size: 2rem;
+}
+
+.team-card h3 {
+    margin: 0 0 5px;
+}
+
+.team-role {
+    color: var(--mir-cyan);
+    font-size: .85rem;
+}
+
+.team-card p {
+    color: var(--mir-text-muted);
+    font-size: .88rem;
+}
+
+.team-more {
+    color: var(--mir-cyan);
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   PERFIL INDIVIDUAL
+========================================= */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.profile-aside {
+    padding: 30px;
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 160px;
+    height: 160px;
+    margin: auto auto 20px;
+    font-size: 3rem;
+}
+
+.profile-aside h2 {
+    margin-bottom: 5px;
+}
+
+.profile-aside p {
+    color: var(--mir-cyan);
+}
+
+.profile-content {
+    padding: 32px;
+}
+
+.profile-content p {
+    color: var(--mir-text-muted);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+    .partner-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout,
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 620px) {
+    .mir-menu {
+        display: block;
+    }
+
+    .mir-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .mir-links.is-open {
+        display: flex;
+    }
+
+    .mir-nav {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .partner-grid,
+    .team-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-field.full {
+        grid-column: auto;
+    }
+
+    .contact-info,
+    .contact-form,
+    .profile-content {
+        padding: 22px;
+    }
+}
