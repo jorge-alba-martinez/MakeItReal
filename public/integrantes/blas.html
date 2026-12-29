@@ -1,28 +1,38 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mateo Orozco | MakeItReal</title>
+    <title>Blas Durant | MakeItReal</title>
 
-    <link rel="stylesheet" href="../../CSS/global.css">
-    <link rel="stylesheet" href="../../CSS/paginas.css">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/paginas.css">
+    <link rel="stylesheet" href="../../css/corporativo.css">
 </head>
 
 <body class="page-integrante">
 
     <header class="mir-header">
-        <div class="mir-container mir-nav">
-            <a href="../producto.html" class="mir-logo">MakeItReal</a>
-            <button class="mir-menu">☰</button>
+        <div class="mir-nav mir-glass">
 
-            <nav class="mir-links">
+            <a href="../../index.html" class="mir-logo">
+                <span class="mir-logo-dot"></span>
+                MakeItReal
+            </a>
+
+            <button class="mir-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false">☰</button>
+
+            <nav class="mir-links" aria-label="Navegación principal">
+                <a href="../../index.html">Inicio</a>
                 <a href="../producto.html">Producto</a>
+                <a href="../startup.html">Startup</a>
                 <a href="../equipo.html" class="active">Equipo</a>
+                <a href="../blog.html">Blog</a>
                 <a href="../socios.html">Socios</a>
                 <a href="../contacto.html">Contacto</a>
+                <a href="../producto.html#precios" class="mir-btn-primary">Pre-reservar</a>
             </nav>
+
         </div>
     </header>
 
@@ -30,7 +40,7 @@
 
         <section class="mir-hero mir-container">
             <span class="mir-eyebrow">NUESTRO EQUIPO</span>
-            <h1>Conoce a <span class="mir-gradient">Mateo</span></h1>
+            <h1>Conoce a <span class="mir-gradient">Blas</span></h1>
             <p>Las personas que hacen posible MakeItReal.</p>
         </section>
 
@@ -38,11 +48,13 @@
             <div class="mir-container profile-layout">
 
                 <aside class="mir-card profile-aside">
-                    <div class="profile-avatar">
-                        <img src="../img/mateo.jpg" alt="Mateo Orozco">
-                    </div>
-                    <h2>Mateo Orozco</h2>
-                    <p>Desarrollo web y tecnología</p>
+                    <!-- TODO: guarda tu foto real en public/img/equipo/blas.jpg y cambia "BD" por:
+                         <img src="../img/equipo/blas.jpg" alt="Blas Durant"> -->
+                    <div class="profile-avatar profile-initials">BD</div>
+                    <h2>Blas Durant</h2>
+                    <p>CEO y CFO</p>
+                    <!-- TODO: cambia este aviso por tus enlaces, igual que en jorge.html -->
+                    <span class="profile-pending">Pendiente: LinkedIn y GitHub</span>
                     <a href="../equipo.html" class="mir-button">
                         ← Volver al equipo
                     </a>
@@ -53,27 +65,38 @@
                     <h2>Sobre mí</h2>
 
                     <p>
-                        Mateo forma parte del equipo de desarrollo
-                        tecnológico de MIRAI. Su trabajo se centra
-                        en construir y mantener la plataforma digital,
-                        buscando ofrecer una experiencia intuitiva,
-                        moderna y accesible.
+                        Soy Blas Durant, CEO y CFO de MakeItReal.
+                        Me encargo de definir hacia dónde va la empresa,
+                        qué valor aporta Vision One y cómo puede
+                        sostenerse económicamente.
                     </p>
 
                     <h3>Área de trabajo</h3>
 
                     <p>
-                        Desarrollo web, integración de funcionalidades,
-                        arquitectura de la plataforma y bases de datos.
+                        Visión y estrategia, propuesta de valor,
+                        modelo de negocio, planes y precios.
+                        En la web, la página de inicio y la sección
+                        sobre la startup.
                     </p>
 
                     <h3>Objetivo en MakeItReal</h3>
 
                     <p>
-                        Convertir ideas tecnológicas complejas
-                        en herramientas digitales sencillas
-                        y útiles para cualquier usuario.
+                        Conseguir que la realidad virtual y aumentada
+                        llegue a más personas con un producto útil
+                        y un modelo de negocio realista.
                     </p>
+
+                    <!-- TODO: completa tu currículum resumido -->
+                    <h3>Formación</h3>
+                    <span class="profile-pending">Pendiente: estudios, centro y fechas</span>
+
+                    <h3>Experiencia y proyectos</h3>
+                    <span class="profile-pending">Pendiente: experiencia, proyectos o voluntariado</span>
+
+                    <h3>Habilidades e idiomas</h3>
+                    <span class="profile-pending">Pendiente: habilidades e idiomas</span>
 
                     <a href="../contacto.html" class="mir-button">
                         Contactar con MakeItReal →

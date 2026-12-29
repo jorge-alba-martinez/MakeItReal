@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MakeItReal crea Vision One, un visor ultraligero que une realidad virtual y realidad aumentada en un solo dispositivo.">
+
+    <title>MakeItReal | Realidad virtual y aumentada en un solo visor</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos: variables globales, componentes comunes y páginas corporativas -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/paginas.css">
+    <link rel="stylesheet" href="css/corporativo.css">
+</head>
+
+<body class="page-inicio">
+
+    <!-- NAVEGACIÓN -->
+    <header class="mir-header">
+        <div class="mir-nav mir-glass">
+
+            <a href="index.html" class="mir-logo">
+                <span class="mir-logo-dot"></span>
+                MakeItReal
+            </a>
+
+            <button class="mir-menu" aria-label="Abrir o cerrar el menú" aria-expanded="false">☰</button>
+
+            <nav class="mir-links" aria-label="Navegación principal">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="public/producto.html">Producto</a>
+                <a href="public/startup.html">Startup</a>
+                <a href="public/equipo.html">Equipo</a>
+                <a href="public/blog.html">Blog</a>
+                <a href="public/socios.html">Socios</a>
+                <a href="public/contacto.html">Contacto</a>
+                <a href="public/producto.html#precios" class="mir-btn-primary">Pre-reservar</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- PROPUESTA DE VALOR -->
+        <section class="mir-hero mir-container home-hero">
+
+            <div>
+                <span class="mir-eyebrow">
+                    Realidad virtual y aumentada
+                </span>
+
+                <h1>
+                    Dos realidades,
+                    <span class="mir-gradient">un solo visor</span>
+                </h1>
+
+                <p>
+                    Vision One pesa 210 g y pasa de la inmersión total
+                    a la realidad aumentada con un toque lateral.
+                    Para jugar, diseñar y aprender sin cambiar de dispositivo.
+                </p>
+
+                <div class="home-actions">
+                    <a href="public/producto.html" class="mir-button">Descubrir Vision One</a>
+                    <a href="public/contacto.html" class="mir-button mir-button-outline">Solicitar demo</a>
+                </div>
+            </div>
+
+            <!-- Misma ilustración del visor que en producto.html -->
+            <div class="mir-card home-visor">
+                <svg viewBox="0 0 400 220" role="img" aria-label="Ilustración del visor Vision One">
+                    <defs>
+                        <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0F172A"/>
+                            <stop offset="100%" stop-color="#1E293B"/>
+                        </linearGradient>
+                        <linearGradient id="lensGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.8"/>
+                            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Correa -->
+                    <path d="M40 90 C10 90, 10 130, 40 130 L360 130 C390 130, 390 90, 360 90 Z" fill="#0F172A" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+                    <!-- Cuerpo del visor -->
+                    <rect x="65" y="45" width="270" height="130" rx="45" fill="url(#visorGrad)" stroke="url(#lensGlow)" stroke-width="3"/>
+                    <!-- Cristal frontal -->
+                    <rect x="85" y="65" width="230" height="90" rx="32" fill="#07090E" opacity="0.9"/>
+                    <!-- Reflejo -->
+                    <path d="M110 85 Q200 65 290 85" stroke="#00F0FF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+                    <circle cx="145" cy="115" r="22" fill="none" stroke="rgba(0,240,255,0.3)" stroke-width="2"/>
+                    <circle cx="255" cy="115" r="22" fill="none" stroke="rgba(139,92,246,0.3)" stroke-width="2"/>
+                    <!-- Sensores laterales -->
+                    <circle cx="100" cy="110" r="4" fill="#00F0FF"/>
+                    <circle cx="300" cy="110" r="4" fill="#8B5CF6"/>
+                </svg>
+            </div>
+
+        </section>
+
+
+        <!-- CIFRAS DEL PRODUCTO (las mismas que en producto.html) -->
+        <section class="mir-section" aria-label="Características principales">
+            <div class="mir-container">
+                <dl class="mir-card stats-grid">
+                    <div>
+                        <dt>Pantalla Micro-OLED</dt>
+                        <dd>8K</dd>
+                    </div>
+                    <div>
+                        <dt>Tasa de refresco</dt>
+                        <dd>120 Hz</dd>
+                    </div>
+                    <div>
+                        <dt>Peso</dt>
+                        <dd>210 g</dd>
+                    </div>
+                    <div>
+                        <dt>Batería modular</dt>
+                        <dd>Hasta 5 h</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+
+        <!-- PROBLEMA Y SOLUCIÓN -->
+        <section class="mir-section">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Por qué existe Vision One</h2>
+                    <p>La tecnología inmersiva es útil cuando apetece llevarla puesta.</p>
+                </div>
+
+                <div class="corp-grid corp-grid-2">
+                    <article class="mir-card corp-card">
+                        <span class="mir-eyebrow">El problema</span>
+                        <h3>Visores que cansan y se quedan a medias</h3>
+                        <p>
+                            El peso, los mareos y la batería acortan las sesiones.
+                            Y quien necesita realidad virtual y aumentada
+                            suele acabar usando dos dispositivos distintos.
+                        </p>
+                    </article>
+
+                    <article class="mir-card corp-card">
+                        <span class="mir-eyebrow">Nuestra solución</span>
+                        <h3>Un visor ligero para los dos modos</h3>
+                        <p>
+                            Vision One reúne VR y AR en un chasis de magnesio
+                            y fibra de carbono, con un chip propio que mantiene
+                            la imagen estable y baterías que se cambian sin apagarlo.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- BENEFICIOS -->
+        <section class="mir-section">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Lo que ganas con Vision One</h2>
+                </div>
+
+                <div class="corp-grid corp-grid-4">
+                    <article class="mir-card corp-card">
+                        <h3>VR y AR al instante</h3>
+                        <p>Entra en un mundo virtual o coloca hologramas en tu habitación con el mismo visor.</p>
+                    </article>
+                    <article class="mir-card corp-card">
+                        <h3>Sesiones largas</h3>
+                        <p>Con 210 g, está diseñado para usarse durante cuatro horas o más.</p>
+                    </article>
+                    <article class="mir-card corp-card">
+                        <h3>Sin interrupciones</h3>
+                        <p>Cambia la batería modular en caliente y sigue donde estabas.</p>
+                    </article>
+                    <article class="mir-card corp-card">
+                        <h3>Sonido que te rodea</h3>
+                        <p>El audio espacial se adapta a la forma de tu habitación en tiempo real.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CASOS DE USO -->
+        <section class="mir-section">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Para qué se utiliza</h2>
+                    <p>
+                        Tres ejemplos.
+                        <a href="public/producto.html#casos" class="corp-link">Ver los casos de uso en detalle →</a>
+                    </p>
+                </div>
+
+                <div class="corp-grid corp-grid-3">
+                    <article class="mir-card corp-card">
+                        <h3>Gaming</h3>
+                        <p>Juega en 8K a 120 Hz y usa las manos como mando cuando lo prefieras.</p>
+                    </article>
+                    <article class="mir-card corp-card">
+                        <h3>Diseño 3D</h3>
+                        <p>Revisa prototipos a escala 1:1 con tu equipo, aunque cada uno esté en un sitio.</p>
+                    </article>
+                    <article class="mir-card corp-card">
+                        <h3>Medicina</h3>
+                        <p>Visualiza resonancias en 3D y practica procedimientos sin riesgo para el paciente.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PLANES Y PRECIOS (Standard y Pro deben coincidir con producto.html) -->
+        <section class="mir-section" id="planes">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Planes y precios</h2>
+                    <p>Elige una edición de Vision One o cuéntanos qué necesita tu empresa.</p>
+                </div>
+
+                <div class="corp-grid corp-grid-3">
+
+                    <article class="mir-card plan-card">
+                        <h3>Standard</h3>
+                        <p>Para uso diario, gaming y entretenimiento.</p>
+                        <div class="plan-price">$899</div>
+                        <ul class="plan-list">
+                            <li>Almacenamiento de 256 GB</li>
+                            <li>Batería estándar (3.5 horas)</li>
+                            <li>Controladores hápticos incluidos</li>
+                        </ul>
+                        <a href="public/producto.html#precios" class="mir-button mir-button-outline">Ver Standard</a>
+                    </article>
+
+                    <article class="mir-card plan-card plan-featured">
+                        <span class="plan-badge">Recomendado</span>
+                        <h3>Pro Edition</h3>
+                        <p>Para creadores, desarrolladores y empresas.</p>
+                        <div class="plan-price mir-gradient">$1,299</div>
+                        <ul class="plan-list">
+                            <li>Almacenamiento de 1 TB</li>
+                            <li>Doble batería modular (5+ horas)</li>
+                            <li>SDK MakeItReal Studio incluido</li>
+                        </ul>
+                        <a href="public/producto.html#precios" class="mir-button">Ver Pro</a>
+                    </article>
+
+                    <article class="mir-card plan-card">
+                        <h3>Empresas</h3>
+                        <p>Para equipos que necesitan varios visores.</p>
+                        <div class="plan-price">A consultar</div>
+                        <ul class="plan-list">
+                            <li>Presupuesto según número de visores</li>
+                            <li>Demostración para tu equipo</li>
+                            <li>Ayuda con la puesta en marcha</li>
+                        </ul>
+                        <a href="public/contacto.html" class="mir-button mir-button-outline">Pedir presupuesto</a>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ACCESO AL RESTO DE SECCIONES -->
+        <section class="mir-section">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Conoce MakeItReal</h2>
+                </div>
+
+                <div class="corp-grid corp-grid-3">
+                    <a href="public/startup.html" class="mir-card corp-card">
+                        <h3>La startup</h3>
+                        <p>Misión, visión, historia y modelo de negocio.</p>
+                        <span class="team-more">Conocer la empresa →</span>
+                    </a>
+                    <a href="public/equipo.html" class="mir-card corp-card">
+                        <h3>El equipo</h3>
+                        <p>Las cuatro personas que hay detrás del proyecto.</p>
+                        <span class="team-more">Ver el equipo →</span>
+                    </a>
+                    <a href="public/socios.html" class="mir-card corp-card">
+                        <h3>Socios</h3>
+                        <p>Con quién colaboramos en el mundo de la VR y la AR.</p>
+                        <span class="team-more">Ver los socios →</span>
+                    </a>
+                    <a href="public/blog.html" class="mir-card corp-card">
+                        <h3>Blog</h3>
+                        <p>Novedades y avances de MakeItReal.</p>
+                        <span class="team-more">Leer el blog →</span>
+                    </a>
+                    <a href="public/faq-legal.html" class="mir-card corp-card">
+                        <h3>Preguntas frecuentes</h3>
+                        <p>Dudas habituales e información legal.</p>
+                        <span class="team-more">Resolver dudas →</span>
+                    </a>
+                    <a href="public/contacto.html" class="mir-card corp-card">
+                        <h3>Contacto</h3>
+                        <p>Consultas, colaboraciones y demostraciones.</p>
+                        <span class="team-more">Escribirnos →</span>
+                    </a>
+                </div>
+
+                <div class="mir-card partner-cta">
+                    <h2>¿Quieres probar Vision One?</h2>
+                    <p>Cuéntanos para qué lo usarías y preparamos una demostración.</p>
+                    <a href="public/contacto.html" class="mir-button">Solicitar demo →</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="mir-footer">
+        <div class="mir-container mir-footer-content">
+            <span>© 2026 MakeItReal. Startup ficticia, proyecto académico.</span>
+            <a href="public/faq-legal.html">FAQ y legal</a>
+        </div>
+    </footer>
+
+
+    <script src="js/nav-pages.js" defer></script>
+
+</body>
+</html>
