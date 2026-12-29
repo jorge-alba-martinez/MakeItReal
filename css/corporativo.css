@@ -1,0 +1,458 @@
+/* =========================================
+   PÁGINAS CORPORATIVAS
+   index.html, public/startup.html y public/integrantes/blas.html
+   Se carga después de global.css (variables) y paginas.css (componentes)
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px; /* evita que la cabecera fija tape los anclajes */
+}
+
+/* Mismo fondo que el resto de páginas */
+.page-inicio,
+.page-startup {
+    background:
+        radial-gradient(circle at 15% 10%, rgba(0,240,255,.10), transparent 35%),
+        radial-gradient(circle at 85% 30%, rgba(139,92,246,.13), transparent 35%),
+        var(--mir-bg-dark);
+    color: var(--mir-text-main);
+    font-family: var(--mir-font-sans);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.page-inicio *,
+.page-startup * {
+    box-sizing: border-box;
+}
+
+.page-inicio h1,
+.page-inicio h2,
+.page-inicio h3,
+.page-startup h1,
+.page-startup h2,
+.page-startup h3 {
+    font-family: var(--mir-font-display);
+    line-height: 1.25;
+}
+
+/* La frase en degradado salta de línea entera, sin partirse */
+.mir-hero .mir-gradient {
+    display: inline-block;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--mir-cyan);
+    outline-offset: 4px;
+}
+
+.mir-footer a {
+    color: var(--mir-text-main);
+}
+
+/* =========================================
+   ELEMENTOS COMUNES
+========================================= */
+
+.corp-grid {
+    display: grid;
+    gap: 22px;
+}
+
+.corp-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.corp-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.corp-grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.corp-card {
+    display: block;
+    padding: 28px;
+    color: var(--mir-text-main);
+    text-decoration: none;
+}
+
+.corp-card h2,
+.corp-card h3 {
+    margin: 0 0 10px;
+}
+
+.corp-card .mir-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.corp-card p {
+    margin: 0;
+    color: var(--mir-text-muted);
+}
+
+.corp-card .team-more,
+.corp-card .corp-link {
+    display: inline-block;
+    margin-top: 16px;
+}
+
+.corp-wide {
+    margin-top: 22px;
+}
+
+.corp-link {
+    color: var(--mir-cyan);
+}
+
+.partner-cta p {
+    color: var(--mir-text-muted);
+    margin-bottom: 24px;
+}
+
+/* Variante secundaria de .mir-button */
+.mir-button-outline {
+    background: transparent;
+    color: var(--mir-text-main);
+    box-shadow: inset 0 0 0 1px var(--mir-border-glow);
+}
+
+.mir-button-outline:hover {
+    box-shadow: inset 0 0 0 1px var(--mir-cyan);
+}
+
+/* =========================================
+   INICIO
+========================================= */
+
+.home-hero {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 50px;
+    align-items: center;
+    text-align: left;
+}
+
+.home-hero p {
+    margin: 0;
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.home-visor {
+    padding: 35px;
+}
+
+.home-visor svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 0 25px rgba(0,240,255,.25));
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 0;
+    padding: 28px;
+    text-align: center;
+}
+
+/* El dato se ve encima de su etiqueta */
+.stats-grid div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+}
+
+.stats-grid dt {
+    color: var(--mir-text-muted);
+    font-size: .9rem;
+}
+
+.stats-grid dd {
+    margin: 0;
+    color: var(--mir-cyan);
+    font: 700 2rem var(--mir-font-display);
+}
+
+/* Planes */
+.plan-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.plan-featured {
+    border-color: var(--mir-cyan);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -13px;
+    right: 24px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--mir-cyan);
+    color: var(--mir-bg-dark);
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.plan-card h3 {
+    margin: 0 0 6px;
+    font-size: 1.5rem;
+}
+
+.plan-card p {
+    margin: 0;
+    color: var(--mir-text-muted);
+}
+
+.plan-price {
+    margin: 22px 0;
+    font: 700 2.2rem var(--mir-font-display);
+}
+
+.plan-list {
+    flex-grow: 1; /* alinea los botones de las tres tarjetas */
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+    color: var(--mir-text-muted);
+}
+
+.plan-list li {
+    margin-bottom: 10px;
+}
+
+.plan-list li::before {
+    content: "✓ ";
+    color: var(--mir-cyan);
+}
+
+.plan-card .mir-button {
+    text-align: center;
+}
+
+/* =========================================
+   STARTUP: HISTORIA
+========================================= */
+
+.timeline {
+    max-width: 760px;
+    margin: 0;
+    padding: 0 0 0 32px;
+    list-style: none;
+    border-left: 2px solid var(--mir-border-glow);
+}
+
+.timeline li {
+    position: relative;
+    padding-bottom: 32px;
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: -40px; /* centra el punto sobre la línea */
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--mir-cyan);
+}
+
+.timeline h3 {
+    margin: 4px 0 6px;
+}
+
+.timeline p {
+    margin: 0;
+    color: var(--mir-text-muted);
+}
+
+/* =========================================
+   STARTUP: ORGANIGRAMA
+========================================= */
+
+.org-chart,
+.org-chart ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.org-card {
+    display: block;
+    padding: 24px 20px;
+    text-align: center;
+    color: var(--mir-text-main);
+    text-decoration: none;
+}
+
+.org-card h3 {
+    margin: 0 0 4px;
+}
+
+.org-card p {
+    margin: 10px 0 0;
+    color: var(--mir-text-muted);
+    font-size: .9rem;
+}
+
+.org-chart > li > .org-card {
+    max-width: 340px;
+    margin: 0 auto;
+    border-color: var(--mir-cyan);
+}
+
+/* Segundo nivel: tres columnas unidas por líneas */
+.org-chart ul {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 30px;
+}
+
+/* Línea que baja desde el CEO */
+.org-chart ul::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 30px;
+    border-left: 2px solid var(--mir-border-glow);
+}
+
+.org-chart ul li {
+    position: relative;
+    padding: 30px 11px 0;
+}
+
+/* Línea horizontal */
+.org-chart ul li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-top: 2px solid var(--mir-border-glow);
+}
+
+.org-chart ul li:first-child::before { left: 50%; }
+.org-chart ul li:last-child::before { right: 50%; }
+
+/* Línea que baja a cada persona */
+.org-chart ul li::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 30px;
+    border-left: 2px solid var(--mir-border-glow);
+}
+
+.org-chart ul .org-card {
+    height: 100%;
+}
+
+/* =========================================
+   PERFIL DE BLAS
+========================================= */
+
+.profile-initials {
+    font-size: 3rem;
+}
+
+/* Marca lo que falta: borrar cuando el perfil esté completo */
+.profile-pending {
+    display: block;
+    margin: 0 0 22px;
+    padding: 10px 14px;
+    border: 1px dashed var(--mir-violet);
+    border-radius: var(--mir-radius-sm);
+    color: var(--mir-text-muted);
+    font-size: .9rem;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+    .home-hero,
+    .corp-grid-2,
+    .corp-grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .corp-grid-4,
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Organigrama en vertical: una línea une a las tarjetas */
+    .org-chart ul {
+        grid-template-columns: 1fr;
+        padding-top: 0;
+    }
+
+    .org-chart ul li {
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+        padding: 30px 0 0;
+    }
+
+    .org-chart ul::before,
+    .org-chart ul li::before {
+        display: none;
+    }
+
+    .org-chart ul .org-card {
+        height: auto;
+    }
+}
+
+@media (max-width: 620px) {
+    .stats-grid dd {
+        font-size: 1.5rem;
+        white-space: nowrap;
+    }
+
+    .corp-grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .mir-hero {
+        padding-top: 55px;
+    }
+
+    .mir-section {
+        padding-bottom: 55px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .mir-card,
+    .mir-button {
+        transition: none;
+    }
+
+    .mir-card:hover,
+    .mir-button:hover {
+        transform: none;
+    }
+}
