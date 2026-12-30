@@ -10,6 +10,7 @@
 
     <link rel="stylesheet" href="../css/global.css">
     <link rel="stylesheet" href="../css/paginas.css">
+    <link rel="stylesheet" href="../css/corporativo.css">
 </head>
 
 <body class="page-equipo">
@@ -46,7 +47,7 @@
         <section class="mir-hero mir-container">
 
             <span class="mir-eyebrow">
-                LAS PERSONAS DETRÁS DE MIRAI
+                LAS PERSONAS DETRÁS DE MAKEITREAL
             </span>
 
             <h1>
@@ -76,7 +77,8 @@
                     <p>
                         Detrás de cada experiencia hay personas
                         con talento, creatividad y pasión por innovar.
-                        Selecciona un integrante para conocerlo mejor.
+                        Selecciona un integrante para conocerlo mejor
+                        o consulta el <a href="#organigrama" class="corp-link">organigrama</a>.
                     </p>
 
                 </div>
@@ -95,12 +97,12 @@
                         <h3>Mateo Orozco</h3>
 
                         <span class="team-role">
-                            Desarrollo web y tecnología
+                            CMO y COO
                         </span>
 
                         <p>
-                            Responsable del desarrollo tecnológico
-                            y de la plataforma digital.
+                            Responsable de la comunicación, la marca
+                            y la organización del equipo.
                         </p>
 
                         <span class="team-more">
@@ -120,12 +122,12 @@
                         <h3>Jorge Alba</h3>
 
                         <span class="team-role">
-                            Dirección creativa y UX/UI
+                            CTO
                         </span>
 
                         <p>
-                            Encargado del diseño visual y de
-                            la experiencia de usuario.
+                            Responsable de la arquitectura técnica
+                            y del desarrollo de la plataforma web.
                         </p>
 
                         <span class="team-more">
@@ -139,7 +141,8 @@
                        class="mir-card team-card">
 
                         <div class="team-avatar">
-                            <img src="img/equipo/pablo.jpg" alt="Pablo Fuentes">
+                            <!-- TODO: cambiar por <img src="img/pablo.jpg" alt="Pablo Fuentes"> al subir la foto real -->
+                            <span style="font-size:2.2rem;">PF</span>
                         </div>
 
                         <h3>Pablo Fuentes</h3>
@@ -149,8 +152,8 @@
                         </span>
 
                         <p>
-                            Especialista en entornos inmersivos,
-                            modelado y experiencias tridimensionales.
+                            Responsable del producto, la experiencia
+                            de usuario y el marco legal.
                         </p>
 
                         <span class="team-more">
@@ -160,23 +163,24 @@
                     </a>
 
 
-                    <a href="integrantes/Blas.html"
+                    <a href="integrantes/blas.html"
                        class="mir-card team-card">
 
                         <div class="team-avatar">
-                            <img src="img/equipo/blas.jpg" alt="Blas Durant">
+                            <!-- TODO: cambiar por <img src="img/blas.jpg" alt="Blas Durant"> al subir la foto real -->
+                            <span style="font-size:2.2rem;">BD</span>
                         </div>
 
 
                         <h3>Blas Durant</h3>
 
                         <span class="team-role">
-                            Marketing y comunicación
+                            CEO y CFO
                         </span>
 
                         <p>
-                            Responsable de la comunicación,
-                            identidad de marca y colaboraciones.
+                            Responsable de la estrategia, la propuesta
+                            de valor y las finanzas.
                         </p>
 
                         <span class="team-more">
@@ -190,6 +194,53 @@
 
             </div>
 
+        </section>
+
+
+        <!-- ORGANIGRAMA: el mismo que en startup.html; si cambia un rol, hay que actualizar los dos -->
+        <section class="mir-section" id="organigrama">
+            <div class="mir-container">
+
+                <div class="mir-section-title">
+                    <h2>Nuestro organigrama</h2>
+                    <p>Cómo se reparten los roles dentro de MakeItReal.</p>
+                </div>
+
+                <ul class="org-chart">
+                    <li>
+                        <a href="integrantes/blas.html" class="mir-card org-card">
+                            <h3>Blas Durant</h3>
+                            <span class="team-role">CEO y CFO</span>
+                            <p>Estrategia, propuesta de valor y finanzas.</p>
+                        </a>
+
+                        <ul>
+                            <li>
+                                <a href="integrantes/pablo.html" class="mir-card org-card">
+                                    <h3>Pablo Fuentes</h3>
+                                    <span class="team-role">CPO y UX/UI Lead</span>
+                                    <p>Producto, navegación y marco legal.</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="integrantes/jorge.html" class="mir-card org-card">
+                                    <h3>Jorge Alba</h3>
+                                    <span class="team-role">CTO</span>
+                                    <p>Arquitectura técnica y desarrollo web.</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="integrantes/mateo.html" class="mir-card org-card">
+                                    <h3>Mateo Orozco</h3>
+                                    <span class="team-role">CMO y COO</span>
+                                    <p>Comunicación, marca y organización.</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+
+            </div>
         </section>
 
     </main>
