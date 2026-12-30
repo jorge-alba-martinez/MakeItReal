@@ -4,7 +4,6 @@
 > Proyecto académico desarrollado por el **Grupo B1-3** (1.º Ingeniería Informática) para la Práctica 2. Marca y startup ficticia enfocada en soluciones de Realidad Virtual (VR) y Realidad Aumentada (AR).
 
 - **Repositorio:** https://github.com/jorge-alba-martinez/MakeItReal
-- **Rama de documentación activa:** `docs/pablo-ddd-readme`
 - **Licencia:** ver archivo `LICENSE` en la raíz del repositorio
 
 ---
