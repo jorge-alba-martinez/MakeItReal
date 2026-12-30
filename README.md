@@ -171,9 +171,7 @@ El ecosistema de Vision One necesita empresas de cuatro ámbitos:
 - **Contenido:** aplicaciones y juegos que den motivos para usarlo.
 - **Uso profesional:** empresas que apliquen la VR y la AR al diseño o la formación.
 
-> **Pendiente:** la página de socios muestra por ahora perfiles de creadores de contenido. Falta incorporar al menos cuatro empresas reales, con su relevancia y el enlace a su web oficial, y explicar aquí por qué se eligió cada una.
 
----
 
 ## 8. Trabajo realizado
 
