@@ -372,17 +372,6 @@ button:focus-visible {
     font-size: 3rem;
 }
 
-/* Marca lo que falta: borrar cuando el perfil esté completo */
-.profile-pending {
-    display: block;
-    margin: 0 0 22px;
-    padding: 10px 14px;
-    border: 1px dashed var(--mir-violet);
-    border-radius: var(--mir-radius-sm);
-    color: var(--mir-text-muted);
-    font-size: .9rem;
-}
-
 /* =========================================
    RESPONSIVE
 ========================================= */
